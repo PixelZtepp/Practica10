@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1034829262686",
+    "firebase_url": "https://practica-9-d7927-default-rtdb.firebaseio.com",
+    "project_id": "practica-9-d7927",
+    "storage_bucket": "practica-9-d7927.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034829262686:android:91ee41e044340e519869cf",
+        "android_client_info": {
+          "package_name": "mx.edu.itesca.practica10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPmI-6N_Qf5_vNBdGLvvgWcCLThBrJSyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034829262686:android:76e98e31c5c863f19869cf",
+        "android_client_info": {
+          "package_name": "mx.edu.itesca.practica9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPmI-6N_Qf5_vNBdGLvvgWcCLThBrJSyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
